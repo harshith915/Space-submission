@@ -1,0 +1,4 @@
+3 personal learning  goals for backend development
+1.I want to  develop backend web applications.
+2.I  want to learn how to use  git and github in real time applications.
+3.I want to learn  using APIS and connect to the database
